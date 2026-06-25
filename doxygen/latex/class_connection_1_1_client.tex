@@ -1,0 +1,182 @@
+\doxysection{Connection\+::Client Class Reference}
+\hypertarget{class_connection_1_1_client}{}\label{class_connection_1_1_client}\index{Connection::Client@{Connection::Client}}
+
+
+\doxylink{class_connection_1_1_client}{Client} class for managing client-\/server connections.  
+
+
+
+
+{\ttfamily \#include $<$Client.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_connection_1_1_client_aa812f841c70325accbbea6d50eadab76}{Client}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor of the \doxylink{class_connection_1_1_client}{Client} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_connection_1_1_client_a1163f4eb85ba7064d4a0f3adebd00391}{\texorpdfstring{$\sim$}{\string~}\+Client}} ()
+\begin{DoxyCompactList}\small\item\em Destructor of the \doxylink{class_connection_1_1_client}{Client} class. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_connection_1_1_client_a890402636327a6934ef9e40f68a6ebfe}{create\+\_\+client}} (size\+\_\+t \+\_\+port, std\+::string \&machine)
+\begin{DoxyCompactList}\small\item\em Creates a client with the specified port and IP address. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_connection_1_1_client_a8f937eb26f40cfaf79435fb2f044c340}{connect\+\_\+client}} (sf\+::\+Ip\+Address \&server\+Address)
+\begin{DoxyCompactList}\small\item\em Establishes the connection to the server. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_connection_1_1_client_af65a50768c2caaeaca993c1185794584}{read\+\_\+messages}} ()
+\begin{DoxyCompactList}\small\item\em Reads the messages received from the server. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_connection_1_1_client_aa907d5a2a9c86978f90ec45a8252466d}{send\+\_\+messages}} (std\+::string \+\_\+messages)
+\begin{DoxyCompactList}\small\item\em Sends messages to the server. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_connection_1_1_client_a5da9b8680395cd06ab26e8fe4fbbd95b}{get\+\_\+ip}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the client\textquotesingle{}s IP address. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_connection_1_1_client_acab4cb11c28640d5c7bd299bce26b905}{single\+\_\+read\+\_\+msg}} ()
+\begin{DoxyCompactList}\small\item\em Reads a single message from the server. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_connection_1_1_client_a4406861d11c9c1aef0d50b489b4c2608}{set\+\_\+and\+\_\+select}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{class_connection_1_1_client}{Client} class for managing client-\/server connections. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_connection_1_1_client_aa812f841c70325accbbea6d50eadab76}\label{class_connection_1_1_client_aa812f841c70325accbbea6d50eadab76} 
+\index{Connection::Client@{Connection::Client}!Client@{Client}}
+\index{Client@{Client}!Connection::Client@{Connection::Client}}
+\doxysubsubsection{\texorpdfstring{Client()}{Client()}}
+{\footnotesize\ttfamily Connection\+::\+Client\+::\+Client (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Default constructor of the \doxylink{class_connection_1_1_client}{Client} class. 
+
+The constructor for the client class. \Hypertarget{class_connection_1_1_client_a1163f4eb85ba7064d4a0f3adebd00391}\label{class_connection_1_1_client_a1163f4eb85ba7064d4a0f3adebd00391} 
+\index{Connection::Client@{Connection::Client}!````~Client@{\texorpdfstring{$\sim$}{\string~}Client}}
+\index{````~Client@{\texorpdfstring{$\sim$}{\string~}Client}!Connection::Client@{Connection::Client}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Client()}{\string~Client()}}
+{\footnotesize\ttfamily Connection\+::\+Client\+::\texorpdfstring{$\sim$}{\string~}\+Client (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Destructor of the \doxylink{class_connection_1_1_client}{Client} class. 
+
+The destructor for the client class. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_connection_1_1_client_a8f937eb26f40cfaf79435fb2f044c340}\label{class_connection_1_1_client_a8f937eb26f40cfaf79435fb2f044c340} 
+\index{Connection::Client@{Connection::Client}!connect\_client@{connect\_client}}
+\index{connect\_client@{connect\_client}!Connection::Client@{Connection::Client}}
+\doxysubsubsection{\texorpdfstring{connect\_client()}{connect\_client()}}
+{\footnotesize\ttfamily void Connection\+::\+Client\+::connect\+\_\+client (\begin{DoxyParamCaption}\item[{sf\+::\+Ip\+Address \&}]{server\+Address }\end{DoxyParamCaption})}
+
+
+
+Establishes the connection to the server. 
+
+\textbackslash{} brief Connect to the client and set the address \textbackslash{} param \mbox{[} in \mbox{]} none \textbackslash{} param \mbox{[} out \mbox{]} \Hypertarget{class_connection_1_1_client_a890402636327a6934ef9e40f68a6ebfe}\label{class_connection_1_1_client_a890402636327a6934ef9e40f68a6ebfe} 
+\index{Connection::Client@{Connection::Client}!create\_client@{create\_client}}
+\index{create\_client@{create\_client}!Connection::Client@{Connection::Client}}
+\doxysubsubsection{\texorpdfstring{create\_client()}{create\_client()}}
+{\footnotesize\ttfamily void Connection\+::\+Client\+::create\+\_\+client (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{\+\_\+port,  }\item[{std\+::string \&}]{machine }\end{DoxyParamCaption})}
+
+
+
+Creates a client with the specified port and IP address. 
+
+Creates a client to the server and connects to it. If machine is empty the client will connect to the localhost.
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+port} & The port to use for the connection \\
+\hline
+{\em machine} & The IP address or hostname of the server\\
+\hline
+{\em \+\_\+port} & the port to connect to \\
+\hline
+{\em machine} & the machine to connect to or empty for the \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_connection_1_1_client_a5da9b8680395cd06ab26e8fe4fbbd95b}\label{class_connection_1_1_client_a5da9b8680395cd06ab26e8fe4fbbd95b} 
+\index{Connection::Client@{Connection::Client}!get\_ip@{get\_ip}}
+\index{get\_ip@{get\_ip}!Connection::Client@{Connection::Client}}
+\doxysubsubsection{\texorpdfstring{get\_ip()}{get\_ip()}}
+{\footnotesize\ttfamily std\+::string Connection\+::\+Client\+::get\+\_\+ip (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Retrieves the client\textquotesingle{}s IP address. 
+
+Returns the IP address of the client. \textbackslash{} return The IP address of the client as a string or an empty string if there is no IP.
+
+\begin{DoxyReturn}{Returns}
+The client\textquotesingle{}s IP address as a string
+
+\{real\+\_\+ip\} the ip of the connection 
+\end{DoxyReturn}
+\Hypertarget{class_connection_1_1_client_af65a50768c2caaeaca993c1185794584}\label{class_connection_1_1_client_af65a50768c2caaeaca993c1185794584} 
+\index{Connection::Client@{Connection::Client}!read\_messages@{read\_messages}}
+\index{read\_messages@{read\_messages}!Connection::Client@{Connection::Client}}
+\doxysubsubsection{\texorpdfstring{read\_messages()}{read\_messages()}}
+{\footnotesize\ttfamily std\+::string Connection\+::\+Client\+::read\+\_\+messages (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Reads the messages received from the server. 
+
+Read messages from the client until one is available.
+
+\begin{DoxyReturn}{Returns}
+The received messages as a string
+
+A string containing the messages or nullptr 
+\end{DoxyReturn}
+\Hypertarget{class_connection_1_1_client_aa907d5a2a9c86978f90ec45a8252466d}\label{class_connection_1_1_client_aa907d5a2a9c86978f90ec45a8252466d} 
+\index{Connection::Client@{Connection::Client}!send\_messages@{send\_messages}}
+\index{send\_messages@{send\_messages}!Connection::Client@{Connection::Client}}
+\doxysubsubsection{\texorpdfstring{send\_messages()}{send\_messages()}}
+{\footnotesize\ttfamily void Connection\+::\+Client\+::send\+\_\+messages (\begin{DoxyParamCaption}\item[{std\+::string}]{\+\_\+messages }\end{DoxyParamCaption})}
+
+
+
+Sends messages to the server. 
+
+Sends a string of messages to the server. This is a blocking call.
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+messages} & The messages to be sent\\
+\hline
+{\em \+\_\+messages} & The string of messages to send to the \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_connection_1_1_client_a4406861d11c9c1aef0d50b489b4c2608}\label{class_connection_1_1_client_a4406861d11c9c1aef0d50b489b4c2608} 
+\index{Connection::Client@{Connection::Client}!set\_and\_select@{set\_and\_select}}
+\index{set\_and\_select@{set\_and\_select}!Connection::Client@{Connection::Client}}
+\doxysubsubsection{\texorpdfstring{set\_and\_select()}{set\_and\_select()}}
+{\footnotesize\ttfamily void Connection\+::\+Client\+::set\+\_\+and\+\_\+select (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\Hypertarget{class_connection_1_1_client_acab4cb11c28640d5c7bd299bce26b905}\label{class_connection_1_1_client_acab4cb11c28640d5c7bd299bce26b905} 
+\index{Connection::Client@{Connection::Client}!single\_read\_msg@{single\_read\_msg}}
+\index{single\_read\_msg@{single\_read\_msg}!Connection::Client@{Connection::Client}}
+\doxysubsubsection{\texorpdfstring{single\_read\_msg()}{single\_read\_msg()}}
+{\footnotesize\ttfamily std\+::string Connection\+::\+Client\+::single\+\_\+read\+\_\+msg (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Reads a single message from the server. 
+
+\textbackslash{} brief Read a message from the socket
+
+\begin{DoxyReturn}{Returns}
+The received message as a string
+\end{DoxyReturn}
+
+\begin{DoxyParams}{Parameters}
+{\em nothing} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+the message or null 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+client/include/\mbox{\hyperlink{_client_8hpp}{Client.\+hpp}}\item 
+client/src/\mbox{\hyperlink{client_8cpp}{client.\+cpp}}\end{DoxyCompactItemize}

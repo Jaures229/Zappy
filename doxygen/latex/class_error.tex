@@ -1,0 +1,86 @@
+\doxysection{Error Class Reference}
+\hypertarget{class_error}{}\label{class_error}\index{Error@{Error}}
+
+
+Classe représentant une erreur dans le programme.  
+
+
+
+
+{\ttfamily \#include $<$Errors.\+hpp$>$}
+
+Inheritance diagram for Error\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_error}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_error_accd611f3ddae0828adeb6ca251113ffd}{Error}} (const std\+::string \&message)
+\begin{DoxyCompactList}\small\item\em Construit une instance de la classe {\ttfamily \doxylink{class_error}{Error}}. \end{DoxyCompactList}\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_error_a94f60633baf3f7cbd175c05a2d5bec86}{what}} () const noexcept override
+\begin{DoxyCompactList}\small\item\em Retourne le message d\textquotesingle{}erreur associé à l\textquotesingle{}instance. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{class_error_a691fa444f9c2236b9fcef56a8b592c50}{error\+Message}}
+\begin{DoxyCompactList}\small\item\em Message d\textquotesingle{}erreur associé à l\textquotesingle{}instance de la classe. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe représentant une erreur dans le programme. 
+
+Cette classe dérive de la classe {\ttfamily std\+::exception} et permet de gérer et de transmettre des messages d\textquotesingle{}erreur dans le programme. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_error_accd611f3ddae0828adeb6ca251113ffd}\label{class_error_accd611f3ddae0828adeb6ca251113ffd} 
+\index{Error@{Error}!Error@{Error}}
+\index{Error@{Error}!Error@{Error}}
+\doxysubsubsection{\texorpdfstring{Error()}{Error()}}
+{\footnotesize\ttfamily Error\+::\+Error (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construit une instance de la classe {\ttfamily \doxylink{class_error}{Error}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em message} & Le message d\textquotesingle{}erreur à associer à l\textquotesingle{}instance. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_error_a94f60633baf3f7cbd175c05a2d5bec86}\label{class_error_a94f60633baf3f7cbd175c05a2d5bec86} 
+\index{Error@{Error}!what@{what}}
+\index{what@{what}!Error@{Error}}
+\doxysubsubsection{\texorpdfstring{what()}{what()}}
+{\footnotesize\ttfamily const char \texorpdfstring{$\ast$}{*} Error\+::what (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [noexcept]}}
+
+
+
+Retourne le message d\textquotesingle{}erreur associé à l\textquotesingle{}instance. 
+
+\begin{DoxyReturn}{Returns}
+Le message d\textquotesingle{}erreur sous forme de chaîne de caractères C-\/style. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_error_a691fa444f9c2236b9fcef56a8b592c50}\label{class_error_a691fa444f9c2236b9fcef56a8b592c50} 
+\index{Error@{Error}!errorMessage@{errorMessage}}
+\index{errorMessage@{errorMessage}!Error@{Error}}
+\doxysubsubsection{\texorpdfstring{errorMessage}{errorMessage}}
+{\footnotesize\ttfamily std\+::string Error\+::error\+Message\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Message d\textquotesingle{}erreur associé à l\textquotesingle{}instance de la classe. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+gui/include/\mbox{\hyperlink{_errors_8hpp}{Errors.\+hpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,35 @@
+\doxysection{utils.\+hpp}
+\hypertarget{utils_8hpp_source}{}\label{utils_8hpp_source}\index{gui/include/utils.hpp@{gui/include/utils.hpp}}
+\mbox{\hyperlink{utils_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00002\ \textcolor{comment}{**\ EPITECH\ PROJECT,\ 2024}}
+\DoxyCodeLine{00003\ \textcolor{comment}{**\ B-\/YEP-\/400-\/COT-\/4-\/1-\/zappy-\/jaures.agossou}}
+\DoxyCodeLine{00004\ \textcolor{comment}{**\ File\ description:}}
+\DoxyCodeLine{00005\ \textcolor{comment}{**\ utils}}
+\DoxyCodeLine{00006\ \textcolor{comment}{*/}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#ifndef\ UTILS\_HPP\_}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\ \ \ \ \#define\ UTILS\_HPP\_}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\ \ \ \ \#include\ <iostream>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\ \ \ \ \#include\ <map>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\ \ \ \ \#include\ <string>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\ \ \ \ \#include\ <cstring>}}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_string_comparator}{StringComparator}}\ \{}
+\DoxyCodeLine{00015\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_string_comparator_a622c415f22d7459de9265b8267ff27de}{compare}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ str1,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ str2,\ \textcolor{keywordtype}{size\_t}\ n)\ \{}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ std::strncmp(str1,\ str2,\ n);}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_string_comparator_a877a92dcaa11d5521530167f2e4f154f}{compare}}(\textcolor{keyword}{const}\ std::string\&\ str1,\ \textcolor{keyword}{const}\ std::string\&\ str2,\ \textcolor{keywordtype}{size\_t}\ n)\ \{}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ std::strncmp(str1.c\_str(),\ str2.c\_str(),\ n);}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00037\ \ \ \ \ \};}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \ \ \ \ std::map<std::string,\ int>\ \mbox{\hyperlink{utils_8hpp_aca74da8eedb363dc904fd40a03d29152}{check\_args}}\ (\textcolor{keywordtype}{int}\ ac,\ \textcolor{keywordtype}{char}\ \textcolor{keyword}{const}\ *av[]);}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{utils_8hpp_ac29c297ae32acdb2172e926d5f144681}{show\_help}}();}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{utils_8hpp_ad83d724d86b5a9b53cada05fe71a6ae4}{check\_help}}(\textcolor{keywordtype}{int}\ ac,\ \textcolor{keywordtype}{char}\ **av);}
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{utils_8hpp_af833cb420ab789b0b4e5a86b32a9874b}{try\_int}}(std::string\ num);}
+\DoxyCodeLine{00043\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !UTILS\_HPP\_\ */}\textcolor{preprocessor}{}}
+
+\end{DoxyCode}

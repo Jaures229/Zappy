@@ -1,0 +1,202 @@
+\doxysection{GUI\+::Graphics Class Reference}
+\hypertarget{class_g_u_i_1_1_graphics}{}\label{class_g_u_i_1_1_graphics}\index{GUI::Graphics@{GUI::Graphics}}
+
+
+Class representing the graphical part of the game.  
+
+
+
+
+{\ttfamily \#include $<$gui.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_g_u_i_1_1_graphics_ac1e01e89abe690a07818a60993620007}{Graphics}} (int ip, std\+::string \&machine)
+\begin{DoxyCompactList}\small\item\em Constructor of the \doxylink{class_g_u_i_1_1_graphics}{Graphics} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g_u_i_1_1_graphics_a776b2a09d469e33b092b2ea2acd53b96}{\texorpdfstring{$\sim$}{\string~}\+Graphics}} ()
+\begin{DoxyCompactList}\small\item\em Destructor of the \doxylink{class_g_u_i_1_1_graphics}{Graphics} class. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g_u_i_1_1_graphics_a3ba42cd9fecb2c3d140f5beeb69bb8ce}{convert\+\_\+commands}} (std\+::string command)
+\begin{DoxyCompactList}\small\item\em Converts the received commands into graphical actions. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g_u_i_1_1_graphics_a473f5ae37f7202dd5edaa967c00a56e1}{launch}} ()
+\begin{DoxyCompactList}\small\item\em Launches the graphical window. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g_u_i_1_1_graphics_a5c76dc9168e25151cb65192fc87c0451}{open\+\_\+windows}} ()
+\begin{DoxyCompactList}\small\item\em Opens the graphical window. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g_u_i_1_1_graphics_a01fc01bc600e60a36c31f2555824e524}{create\+\_\+tiles}} ()
+\begin{DoxyCompactList}\small\item\em Creates the tiles of the map. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g_u_i_1_1_graphics_a7dd1373556a18ea60382943dd94a2b96}{draw\+\_\+tiles}} ()
+\begin{DoxyCompactList}\small\item\em Draws the tiles of the map. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g_u_i_1_1_graphics_a88d8fbebeb1daefcdd072c152fa0965c}{create\+\_\+sprites}} ()
+\begin{DoxyCompactList}\small\item\em Creates the game sprites. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g_u_i_1_1_graphics_a19a364095052a8d1efde55400b77c85c}{Graphics\+\_\+authetificate}} ()
+\begin{DoxyCompactList}\small\item\em Authenticates the graphical connection. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g_u_i_1_1_graphics_ae3f865ba62e97ee6f2720e179f745cd8}{update}} ()
+\begin{DoxyCompactList}\small\item\em Updates the display. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g_u_i_1_1_graphics_a8b6ba3b5a30226f127f024340831d17b}{send\+\_\+update\+\_\+messages}} ()
+\begin{DoxyCompactList}\small\item\em Sends the update messages. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{class_g_u_i_1_1_tiles}{Tiles}} $>$ \mbox{\hyperlink{class_g_u_i_1_1_graphics_afeb30c6a33c87a00f0b6d3a116965dc4}{\+\_\+tiles}}
+\begin{DoxyCompactList}\small\item\em Vector containing the tiles of the map. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Class representing the graphical part of the game. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_g_u_i_1_1_graphics_ac1e01e89abe690a07818a60993620007}\label{class_g_u_i_1_1_graphics_ac1e01e89abe690a07818a60993620007} 
+\index{GUI::Graphics@{GUI::Graphics}!Graphics@{Graphics}}
+\index{Graphics@{Graphics}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{Graphics()}{Graphics()}}
+{\footnotesize\ttfamily GUI\+::\+Graphics\+::\+Graphics (\begin{DoxyParamCaption}\item[{int}]{ip,  }\item[{std\+::string \&}]{machine }\end{DoxyParamCaption})}
+
+
+
+Constructor of the \doxylink{class_g_u_i_1_1_graphics}{Graphics} class. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ip} & Server IP address \\
+\hline
+{\em machine} & Machine name\\
+\hline
+{\em ip} & \\
+\hline
+{\em machine} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_g_u_i_1_1_graphics_a776b2a09d469e33b092b2ea2acd53b96}\label{class_g_u_i_1_1_graphics_a776b2a09d469e33b092b2ea2acd53b96} 
+\index{GUI::Graphics@{GUI::Graphics}!````~Graphics@{\texorpdfstring{$\sim$}{\string~}Graphics}}
+\index{````~Graphics@{\texorpdfstring{$\sim$}{\string~}Graphics}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Graphics()}{\string~Graphics()}}
+{\footnotesize\ttfamily GUI\+::\+Graphics\+::\texorpdfstring{$\sim$}{\string~}\+Graphics (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Destructor of the \doxylink{class_g_u_i_1_1_graphics}{Graphics} class. 
+
+a / object / string / number. The same as the C ++ version but with a string instead of 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_g_u_i_1_1_graphics_a3ba42cd9fecb2c3d140f5beeb69bb8ce}\label{class_g_u_i_1_1_graphics_a3ba42cd9fecb2c3d140f5beeb69bb8ce} 
+\index{GUI::Graphics@{GUI::Graphics}!convert\_commands@{convert\_commands}}
+\index{convert\_commands@{convert\_commands}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{convert\_commands()}{convert\_commands()}}
+{\footnotesize\ttfamily void GUI\+::\+Graphics\+::convert\+\_\+commands (\begin{DoxyParamCaption}\item[{std\+::string}]{command }\end{DoxyParamCaption})}
+
+
+
+Converts the received commands into graphical actions. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em command} & Command to convert \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_g_u_i_1_1_graphics_a88d8fbebeb1daefcdd072c152fa0965c}\label{class_g_u_i_1_1_graphics_a88d8fbebeb1daefcdd072c152fa0965c} 
+\index{GUI::Graphics@{GUI::Graphics}!create\_sprites@{create\_sprites}}
+\index{create\_sprites@{create\_sprites}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{create\_sprites()}{create\_sprites()}}
+{\footnotesize\ttfamily void GUI\+::\+Graphics\+::create\+\_\+sprites (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Creates the game sprites. 
+
+Create sprites. \Hypertarget{class_g_u_i_1_1_graphics_a01fc01bc600e60a36c31f2555824e524}\label{class_g_u_i_1_1_graphics_a01fc01bc600e60a36c31f2555824e524} 
+\index{GUI::Graphics@{GUI::Graphics}!create\_tiles@{create\_tiles}}
+\index{create\_tiles@{create\_tiles}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{create\_tiles()}{create\_tiles()}}
+{\footnotesize\ttfamily void GUI\+::\+Graphics\+::create\+\_\+tiles (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Creates the tiles of the map. 
+
+Create tiles and put them in \+\_\+tiles and pos\+\_\+stock for use by gui\+\_\+draw\+\_\+tiles. \Hypertarget{class_g_u_i_1_1_graphics_a7dd1373556a18ea60382943dd94a2b96}\label{class_g_u_i_1_1_graphics_a7dd1373556a18ea60382943dd94a2b96} 
+\index{GUI::Graphics@{GUI::Graphics}!draw\_tiles@{draw\_tiles}}
+\index{draw\_tiles@{draw\_tiles}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{draw\_tiles()}{draw\_tiles()}}
+{\footnotesize\ttfamily void GUI\+::\+Graphics\+::draw\+\_\+tiles (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Draws the tiles of the map. 
+
+Draw tiles on the screen in one big rectangle and with height and width equal to the size of the. \Hypertarget{class_g_u_i_1_1_graphics_a19a364095052a8d1efde55400b77c85c}\label{class_g_u_i_1_1_graphics_a19a364095052a8d1efde55400b77c85c} 
+\index{GUI::Graphics@{GUI::Graphics}!Graphics\_authetificate@{Graphics\_authetificate}}
+\index{Graphics\_authetificate@{Graphics\_authetificate}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{Graphics\_authetificate()}{Graphics\_authetificate()}}
+{\footnotesize\ttfamily void GUI\+::\+Graphics\+::\+Graphics\+\_\+authetificate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Authenticates the graphical connection. 
+
+Authentificate the Graphical client into the server. \Hypertarget{class_g_u_i_1_1_graphics_a473f5ae37f7202dd5edaa967c00a56e1}\label{class_g_u_i_1_1_graphics_a473f5ae37f7202dd5edaa967c00a56e1} 
+\index{GUI::Graphics@{GUI::Graphics}!launch@{launch}}
+\index{launch@{launch}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{launch()}{launch()}}
+{\footnotesize\ttfamily void GUI\+::\+Graphics\+::launch (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Launches the graphical window. 
+
+\textbackslash{} brief Open the graphics window and start the \doxylink{namespace_g_u_i}{GUI} \textbackslash{} return none \textbackslash{} ingroup GUILD\+\_\+ \Hypertarget{class_g_u_i_1_1_graphics_a5c76dc9168e25151cb65192fc87c0451}\label{class_g_u_i_1_1_graphics_a5c76dc9168e25151cb65192fc87c0451} 
+\index{GUI::Graphics@{GUI::Graphics}!open\_windows@{open\_windows}}
+\index{open\_windows@{open\_windows}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{open\_windows()}{open\_windows()}}
+{\footnotesize\ttfamily void GUI\+::\+Graphics\+::open\+\_\+windows (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Opens the graphical window. 
+
+Open and close the window. This is the main function of the \doxylink{namespace_g_u_i}{GUI}. It creates the window waits for events and updates. \Hypertarget{class_g_u_i_1_1_graphics_a8b6ba3b5a30226f127f024340831d17b}\label{class_g_u_i_1_1_graphics_a8b6ba3b5a30226f127f024340831d17b} 
+\index{GUI::Graphics@{GUI::Graphics}!send\_update\_messages@{send\_update\_messages}}
+\index{send\_update\_messages@{send\_update\_messages}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{send\_update\_messages()}{send\_update\_messages()}}
+{\footnotesize\ttfamily void GUI\+::\+Graphics\+::send\+\_\+update\+\_\+messages (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Sends the update messages. 
+
+\Hypertarget{class_g_u_i_1_1_graphics_ae3f865ba62e97ee6f2720e179f745cd8}\label{class_g_u_i_1_1_graphics_ae3f865ba62e97ee6f2720e179f745cd8} 
+\index{GUI::Graphics@{GUI::Graphics}!update@{update}}
+\index{update@{update}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void GUI\+::\+Graphics\+::update (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Updates the display. 
+
+Update the Graphical Interface. 
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_g_u_i_1_1_graphics_afeb30c6a33c87a00f0b6d3a116965dc4}\label{class_g_u_i_1_1_graphics_afeb30c6a33c87a00f0b6d3a116965dc4} 
+\index{GUI::Graphics@{GUI::Graphics}!\_tiles@{\_tiles}}
+\index{\_tiles@{\_tiles}!GUI::Graphics@{GUI::Graphics}}
+\doxysubsubsection{\texorpdfstring{\_tiles}{\_tiles}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{class_g_u_i_1_1_tiles}{Tiles}}$>$ GUI\+::\+Graphics\+::\+\_\+tiles}
+
+
+
+Vector containing the tiles of the map. 
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+gui/include/\mbox{\hyperlink{gui_8hpp}{gui.\+hpp}}\item 
+gui/src/\mbox{\hyperlink{gui_8cpp}{gui.\+cpp}}\item 
+gui/src/\mbox{\hyperlink{gui__parse_8cpp}{gui\+\_\+parse.\+cpp}}\item 
+gui/src/\mbox{\hyperlink{gui__phase1_8cpp}{gui\+\_\+phase1.\+cpp}}\item 
+gui/src/\mbox{\hyperlink{gui__phase2_8cpp}{gui\+\_\+phase2.\+cpp}}\item 
+gui/src/\mbox{\hyperlink{gui__phase3_8cpp}{gui\+\_\+phase3.\+cpp}}\item 
+gui/src/\mbox{\hyperlink{gui__phase4_8cpp}{gui\+\_\+phase4.\+cpp}}\item 
+gui/src/\mbox{\hyperlink{gui__team_8cpp}{gui\+\_\+team.\+cpp}}\item 
+gui/src/\mbox{\hyperlink{gui__update_8cpp}{gui\+\_\+update.\+cpp}}\end{DoxyCompactItemize}

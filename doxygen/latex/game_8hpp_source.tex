@@ -1,0 +1,120 @@
+\doxysection{game.\+hpp}
+\hypertarget{game_8hpp_source}{}\label{game_8hpp_source}\index{gui/include/game.hpp@{gui/include/game.hpp}}
+\mbox{\hyperlink{game_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00002\ \textcolor{comment}{**\ EPITECH\ PROJECT,\ 2024}}
+\DoxyCodeLine{00003\ \textcolor{comment}{**\ B-\/YEP-\/400-\/COT-\/4-\/1-\/zappy-\/jaures.agossou}}
+\DoxyCodeLine{00004\ \textcolor{comment}{**\ File\ description:}}
+\DoxyCodeLine{00005\ \textcolor{comment}{**\ game}}
+\DoxyCodeLine{00006\ \textcolor{comment}{*/}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#ifndef\ GAME\_HPP\_}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\ \ \ \ \#define\ GAME\_HPP\_}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\ \ \ \ \#include\ <iostream>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\ \ \ \ \#include\ <fstream>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\ \ \ \ \#include\ <sstream>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\ \ \ \ \#include\ <vector>}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\ \ \ \ \#include\ <SFML/Graphics.hpp>}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\ \ \ \ \#include\ <SFML/Audio.hpp>}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\ \ \ \ \#include\ <SFML/System.hpp>}}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\ \ \ \ \#include\ <SFML/Window.hpp>}}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keyword}{namespace\ }\mbox{\hyperlink{namespace_world}{World}}\ \{}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_world_1_1_inventory}{Inventory}}\ \{}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_world_1_1_inventory_a106f68feddac78d028f8c9ca45e51910}{Inventory}}()\ \{\};}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_world_1_1_inventory_a39a5dca87bfbffd2c0cc1d10ad7818b7}{\string~Inventory}}()\ \{\};}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_inventory_a5e7923a519d67f04e5dd5875b8a21e00}{get\_food}}()\ \{\ \textcolor{keywordflow}{return}\ food;\}}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_inventory_aca81895fbc3d88862001e301facd940a}{get\_linemate}}()\ \{\textcolor{keywordflow}{return}\ linemate;\}}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_inventory_a407d9643681ee9800ec525feb660fb54}{get\_sibur}}()\ \{\textcolor{keywordflow}{return}\ sibur;\}}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_inventory_a2194d5ad7f0f263f9c699730a4f1f1db}{get\_phiras}}()\ \{\textcolor{keywordflow}{return}\ phiras;\}}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_inventory_a6b8c643f0a354fd9c32542085eecbed2}{get\_thystane}}()\ \{\textcolor{keywordflow}{return}\ thystame;\}}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_inventory_aabc06918a5fc04de4e98382398ebe811}{get\_deraumere}}()\ \{\textcolor{keywordflow}{return}\ deraumere;\}}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_inventory_aee4102a8ca4efc1c79b631bf0356227b}{get\_mendiane}}()\ \{\textcolor{keywordflow}{return}\ mendiane;\}}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_world_1_1_inventory_af1e427fd7528aa34e20590d57f9456a5}{fill\_inventory}}(\textcolor{keywordtype}{int}\ \_food,\ \textcolor{keywordtype}{int}\ \_linemate,\ \textcolor{keywordtype}{int}\ \ \_deraumere,\ \textcolor{keywordtype}{int}\ \_sibur,\ \textcolor{keywordtype}{int}\ \_mendiane,\ \textcolor{keywordtype}{int}\ \_phiras,\ \textcolor{keywordtype}{int}\ \_thystame);}
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ food;}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ linemate;}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ sibur;}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ deraumere;}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ phiras;}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ thystame;}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ mendiane;}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_world_1_1_egg}{Egg}}\ \{}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_world_1_1_egg_a4d36bfe4ab21a96bb901ee90be2a1869}{Egg}}();}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_world_1_1_egg_a78081786c598cf4554e3a719618a195b}{\string~Egg}}();}
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ map\_x;}
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ map\_y;}
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ graph\_x;}
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ grap\_y;}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_world_1_1_player}{Player}}\ \{}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_world_1_1_player_afbbb5d8137457ad2cb6d199db0e4f31b}{Player}}();}
+\DoxyCodeLine{00117\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_world_1_1_player_a549048c7ed4aca2b2ae157f23da38459}{\string~Player}}();}
+\DoxyCodeLine{00126\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_world_1_1_player_aea6baeda7299bc9b56d20098b32efcb8}{create\_player}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}\ y,\ \textcolor{keywordtype}{int}\ orientation,\ \textcolor{keywordtype}{int}\ lvl,\ \textcolor{keywordtype}{int}\ number,\ std::string\ team\_name,\ sf::Texture\&\ \_texture);}
+\DoxyCodeLine{00131\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_player_a013e0b6e20d2b31b5083e67a4d1cedc8}{get\_id}}(\textcolor{keywordtype}{void})\ \{\textcolor{keywordflow}{return}\ \_number;\}}
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_player_a929471215ddf87c328b189acd408784a}{get\_orientation}}()\ \{\textcolor{keywordflow}{return}\ ort;\}}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_player_acf257857e026cf8cff77be65da0673d3}{get\_lvl}}()\ \{\textcolor{keywordflow}{return}\ lvl;\}}
+\DoxyCodeLine{00142\ }
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_world_1_1_player_ad80b0a0112de2396872250d5b8e6d98f}{set\_lvl}}(\textcolor{keywordtype}{int}\ \_lvl)\ \{\_lvl\ =\ lvl;\}}
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_player_a8ffec662db81009119257376a8282a23}{get\_map\_x\_position}}()\ \{\textcolor{keywordflow}{return}\ map\_x;\}}
+\DoxyCodeLine{00153\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_world_1_1_player_a8d3101ecb3bc7417a22dcfc411283e58}{get\_map\_y\_position}}()\ \{\textcolor{keywordflow}{return}\ map\_y;\}}
+\DoxyCodeLine{00158\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_world_1_1_player_a0b4997d446d6ef5ae247b293fc00162c}{get\_graphic\_x\_position}}()\ \{\textcolor{keywordflow}{return}\ graph\_x;\}}
+\DoxyCodeLine{00163\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_world_1_1_player_a4138f82d768829c39a23877f30e3b75b}{get\_graphic\_y\_position}}()\ \{\textcolor{keywordflow}{return}\ graph\_y;\}}
+\DoxyCodeLine{00164\ }
+\DoxyCodeLine{00165\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_world_1_1_player_ab5d5f7c4e493795f8ecf2079dc097fc2}{set\_graph\_x\_pos}}(\textcolor{keywordtype}{float}\ x)\ \{\ graph\_x\ =\ x;\}}
+\DoxyCodeLine{00166\ }
+\DoxyCodeLine{00167\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_world_1_1_player_ad2e9f92fd0b31383c286c1f82129855a}{set\_graph\_y\_pos}}(\textcolor{keywordtype}{float}\ y)\ \{\ graph\_y\ =\ y;\}}
+\DoxyCodeLine{00168\ }
+\DoxyCodeLine{00169\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_world_1_1_player_a223a08402d1211b5333aa007948979b3}{set\_sprite\_pos}}(sf::Vector2f\ pos);}
+\DoxyCodeLine{00174\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_world_1_1_inventory}{Inventory}}\&\ \mbox{\hyperlink{class_world_1_1_player_a8e1d3aab3191e2f020614b9831f78de9}{get\_inventory}}()\ \{\ \textcolor{keywordflow}{return}\ \_inventory;\}}
+\DoxyCodeLine{00175\ }
+\DoxyCodeLine{00176\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ sf::RectangleShape\&\ \mbox{\hyperlink{class_world_1_1_player_a5885fcc1a523fb5a6acb351d9c97fce0}{get\_rectangle\_shape}}()\ \{\ \textcolor{keywordflow}{return}\ playerRec;\}}
+\DoxyCodeLine{00177\ }
+\DoxyCodeLine{00178\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ sf::Sprite\&\ \mbox{\hyperlink{class_world_1_1_player_a3f4022d41c961c5dc1d9959dbed1650f}{get\_spite}}()\ \{\ \textcolor{keywordflow}{return}\ s\_player;\}}
+\DoxyCodeLine{00179\ }
+\DoxyCodeLine{00189\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_world_1_1_player_a69d6529116109ec9e6c0e6e14aeabdfe}{fill\_inventory}}(\textcolor{keywordtype}{int}\ \_food,\ \textcolor{keywordtype}{int}\ \_linemate,\ \textcolor{keywordtype}{int}\ \ \_deraumere,\ \textcolor{keywordtype}{int}\ \_sibur,\ \textcolor{keywordtype}{int}\ \_mendiane,\ \textcolor{keywordtype}{int}\ \_phiras,\ \textcolor{keywordtype}{int}\ \_thystame);}
+\DoxyCodeLine{00190\ }
+\DoxyCodeLine{00191\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_world_1_1_player_aa41bd75ae062ede734aaa9c2082baf7e}{set\_orientation}}(\textcolor{keywordtype}{int}\ \_ort)\ \{ort\ =\ \_ort;\}}
+\DoxyCodeLine{00192\ }
+\DoxyCodeLine{00193\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_world_1_1_player_a99804646553d7f3659b58aad044a3733}{update\_position}}(\textcolor{keywordtype}{int}\ \_x,\ \textcolor{keywordtype}{int}\ \_y)\ \{\ map\_x\ =\ \_x;\ map\_y\ =\ \_y;\}}
+\DoxyCodeLine{00194\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00195\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ map\_x;}
+\DoxyCodeLine{00196\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ map\_y;}
+\DoxyCodeLine{00197\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ graph\_x;}
+\DoxyCodeLine{00198\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ graph\_y;}
+\DoxyCodeLine{00199\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ lvl;}
+\DoxyCodeLine{00200\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ ort;}
+\DoxyCodeLine{00201\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ id;}
+\DoxyCodeLine{00202\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ inc\_lvl;}
+\DoxyCodeLine{00203\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::string\ \_team\_name;}
+\DoxyCodeLine{00204\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \_number;}
+\DoxyCodeLine{00205\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ graphic\ representation}}
+\DoxyCodeLine{00206\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_world_1_1_inventory}{Inventory}}\ \_inventory;}
+\DoxyCodeLine{00207\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ sf::RectangleShape\ playerRec;}
+\DoxyCodeLine{00208\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ sf::Texture\ t\_player;}
+\DoxyCodeLine{00209\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ sf::Sprite\ s\_player;}
+\DoxyCodeLine{00210\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{00214\ \ \ \ \ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_world_1_1_team}{Team}}\ \{}
+\DoxyCodeLine{00215\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00219\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_world_1_1_team_a3430af78f0080e58924e1a0b5f80c9dc}{Team}}();}
+\DoxyCodeLine{00223\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_world_1_1_team_a73b9ff217e2d80a3906eba6d3ad18c4e}{\string~Team}}();}
+\DoxyCodeLine{00228\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_world_1_1_team_ae4e17d93e010df2f3b10097b35e7a2c5}{set\_name}}(std::string\ team\_name)\ \{\mbox{\hyperlink{class_world_1_1_team_ad3b94c94101f607809237255fd0819b0}{name}}\ =\ team\_name;\}}
+\DoxyCodeLine{00229\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ add\ a\ function\ to\ add\ a\ player\ in\ the\ team;}}
+\DoxyCodeLine{00230\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{class_world_1_1_team_ad3b94c94101f607809237255fd0819b0}{name}};}
+\DoxyCodeLine{00231\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00232\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ lvl;}
+\DoxyCodeLine{00233\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ num\_player;}
+\DoxyCodeLine{00234\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ max\_number;}
+\DoxyCodeLine{00235\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::vector<std::string>\ \_player\_name;}
+\DoxyCodeLine{00236\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ for\ set\ position\ for\ the\ player}}
+\DoxyCodeLine{00237\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ x,\ y,\ orientation,\ num;}
+\DoxyCodeLine{00238\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{00239\ \ \ \ \ \};}
+\DoxyCodeLine{00240\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !GAME\_HPP\_\ */}\textcolor{preprocessor}{}}
+
+\end{DoxyCode}

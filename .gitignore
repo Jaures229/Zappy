@@ -1,0 +1,8 @@
+a.out
+zappy_gui
+zappy_server
+zappy_ai
+coding-style-reports.log
+.vscode
+B-YEP-400_zappy_GUI_protocol.pdf
+gui/src/Tiles/*.png:Zone.Identifier

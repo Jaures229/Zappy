@@ -1,0 +1,57 @@
+\doxysection{String\+Comparator Class Reference}
+\hypertarget{class_string_comparator}{}\label{class_string_comparator}\index{StringComparator@{StringComparator}}
+
+
+{\ttfamily \#include $<$utils.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{class_string_comparator_a622c415f22d7459de9265b8267ff27de}{compare}} (const char \texorpdfstring{$\ast$}{*}str1, const char \texorpdfstring{$\ast$}{*}str2, size\+\_\+t n)
+\item 
+int \mbox{\hyperlink{class_string_comparator_a877a92dcaa11d5521530167f2e4f154f}{compare}} (const std\+::string \&str1, const std\+::string \&str2, size\+\_\+t n)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_string_comparator_a622c415f22d7459de9265b8267ff27de}\label{class_string_comparator_a622c415f22d7459de9265b8267ff27de} 
+\index{StringComparator@{StringComparator}!compare@{compare}}
+\index{compare@{compare}!StringComparator@{StringComparator}}
+\doxysubsubsection{\texorpdfstring{compare()}{compare()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily int String\+Comparator\+::compare (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{str1,  }\item[{const char \texorpdfstring{$\ast$}{*}}]{str2,  }\item[{size\+\_\+t}]{n }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Compares the first n characters of two C-\/style strings. 
+\begin{DoxyParams}{Parameters}
+{\em str1} & The first string to compare. \\
+\hline
+{\em str2} & The second string to compare. \\
+\hline
+{\em n} & The maximum number of characters to compare. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A negative value if str1 is less than str2, zero if they are equal, and a positive value if str1 is greater than str2. 
+\end{DoxyReturn}
+\Hypertarget{class_string_comparator_a877a92dcaa11d5521530167f2e4f154f}\label{class_string_comparator_a877a92dcaa11d5521530167f2e4f154f} 
+\index{StringComparator@{StringComparator}!compare@{compare}}
+\index{compare@{compare}!StringComparator@{StringComparator}}
+\doxysubsubsection{\texorpdfstring{compare()}{compare()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily int String\+Comparator\+::compare (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{str1,  }\item[{const std\+::string \&}]{str2,  }\item[{size\+\_\+t}]{n }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Compares the first n characters of two std\+::string objects. 
+\begin{DoxyParams}{Parameters}
+{\em str1} & The first string to compare. \\
+\hline
+{\em str2} & The second string to compare. \\
+\hline
+{\em n} & The maximum number of characters to compare. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A negative value if str1 is less than str2, zero if they are equal, and a positive value if str1 is greater than str2. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+gui/include/\mbox{\hyperlink{utils_8hpp}{utils.\+hpp}}\end{DoxyCompactItemize}
